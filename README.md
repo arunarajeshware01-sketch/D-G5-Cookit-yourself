@@ -1,6 +1,21 @@
-# CIY - Cook It Yourself
+# CIY - Cook It Yourself 🍳
 
-**CIY (Cook It Yourself)** is a premium modern recipe sharing platform with an Apple + Spotify + Pinterest inspired design aesthetic featuring glassmorphism, frosted blur cards, warm gradients, smooth GSAP animations, interactive cooking step timers, and a pure PHP 8 + MySQL OOP backend.
+[![PHP Version](https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Design](https://img.shields.io/badge/UI_Design-Glassmorphism-FF69B4?style=for-the-badge)](https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself)
+[![Repo](https://img.shields.io/badge/GitHub-CIY--Cook--It--Yourself-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself)
+
+> **CIY (Cook It Yourself)** is a premium modern recipe sharing platform with an Apple + Spotify + Pinterest inspired design aesthetic featuring glassmorphism, frosted blur cards, warm gradients, smooth GSAP animations, interactive cooking step timers, and a pure PHP 8 + MySQL OOP backend.
+
+---
+
+## 🔗 Repository URL & Quick Clone
+
+- **GitHub Repository**: [https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself.git](https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself.git)
+
+```bash
+git clone https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself.git
+```
 
 ---
 
@@ -16,12 +31,29 @@
 
 ---
 
+## 🛠️ Tech Stack
+
+| Layer | Technologies Used |
+|---|---|
+| **Frontend** | HTML5, Vanilla CSS3 (Glassmorphism), JavaScript (ES6+), GSAP Animations, FontAwesome 6, Chart.js |
+| **Backend** | Pure PHP 8+ (Object-Oriented Programming, PDO) |
+| **Database** | MySQL (Relational Schema, Foreign Keys, Indexes) |
+| **Environment** | XAMPP / Apache / phpMyAdmin |
+
+---
+
 ## 🚀 XAMPP Installation & Setup Instructions
 
-### 1. Place Project in XAMPP `htdocs`
-Copy or move the `CIY` folder into your XAMPP directory:
-- **Windows**: `C:\xampp\htdocs\CIY`
-- **macOS (XAMPP)**: `/Applications/XAMPP/xamppfiles/htdocs/CIY`
+### 1. Clone or Download to XAMPP `htdocs`
+Navigate to your XAMPP `htdocs` folder and clone the repository:
+
+- **Windows**: `C:\xampp\htdocs\`
+- **macOS**: `/Applications/XAMPP/xamppfiles/htdocs/`
+
+```bash
+cd htdocs
+git clone https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself.git CIY
+```
 
 ### 2. Start Apache & MySQL
 Launch XAMPP Control Panel and start **Apache** and **MySQL**.
@@ -105,3 +137,11 @@ CIY/
 │   └── notifications.php   # Activity stream
 └── index.php               # Main application router
 ```
+
+---
+
+## 👤 Author & Maintainer
+
+**Sarthak Anbhule**
+- **GitHub**: [@Sarthak-Anbhule](https://github.com/Sarthak-Anbhule)
+- **Repository**: [CIY-Cook-It-Yourself](https://github.com/Sarthak-Anbhule/CIY-Cook-It-Yourself)
